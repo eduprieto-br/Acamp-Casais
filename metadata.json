@@ -1,0 +1,7 @@
+{
+  "name": "Encontro de Casais - Registro e Presença",
+  "description": "Uma aplicação completa para gestão de presença e avaliação de reuniões de casais, com registro inicial, check-in por busca e dashboard administrativo com IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
